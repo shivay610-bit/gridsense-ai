@@ -1,4 +1,6 @@
-import streamline at st
+import streamlit at st
+import numpy as np
+import pandas as pd
 st.markdown("""
 <style>
 .big-font {
